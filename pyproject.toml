@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "femviz"
+version = "0.0.1"
+description = "FEM visualization and LaTeX calculation sheet generator"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "plotly",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
